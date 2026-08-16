@@ -8,6 +8,7 @@ const quickLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About Mary" },
   { href: "/impact", label: "Impact & Work" },
+  { href: "/gallery", label: "Gallery & Events" },
   { href: "/contact", label: "Contact" },
 ];
 
