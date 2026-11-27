@@ -17,9 +17,46 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Mary Wambui Kamau — Child Protection & Education Systems Leader",
+  metadataBase: new URL("https://www.marykamau.org"),
+  title: {
+    default: "Mary Wambui Kamau | Child Protection & Education Systems Leader",
+    template: "%s | Mary Wambui Kamau",
+  },
   description:
-    "Mary Wambui Kamau is a Kenyan child-protection and education systems leader with 12+ years directing national care reform, multi-site child-welfare operations, and technical vocational education programs.",
+    "Kenyan child-protection and education systems leader with 12+ years directing national care reform, child-welfare operations and TVET programs.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Mary Wambui Kamau",
+    locale: "en_KE",
+    title: "Mary Wambui Kamau | Child Protection & Education Systems Leader",
+    description:
+      "12+ years directing national care reform, child-welfare operations and technical vocational education programs in Kenya.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mary Wambui Kamau | Child Protection & Education Systems Leader",
+    description:
+      "12+ years directing national care reform, child-welfare operations and TVET programs in Kenya.",
+  },
+  robots: { index: true, follow: true },
+  verification: {
+    google: "kxurSQXMNFUl0Jxg__Yom9WlNCWC7GO9R9lDjC-DPqY",
+  },
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Mary Wambui Kamau",
+  url: "https://www.marykamau.org",
+  jobTitle: "Child Protection & Education Systems Leader",
+  nationality: "Kenyan",
+  sameAs: [
+    // Replace with her real profile(s), or delete this array if you don't have one
+    "https://www.linkedin.com/in/mary-kamau-ma-8b1ba191/",
+  ],
 };
 
 export default function RootLayout({
@@ -28,6 +65,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${shantellSans.variable} ${inter.variable} antialiased`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <PageLoader />
         <Navbar />
         {children}
