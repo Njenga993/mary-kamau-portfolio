@@ -19,6 +19,8 @@ const expertiseLinks = [
   "Vocational Education",
 ];
 
+  const portfolioUrl = "https://njenga993.github.io/kspace/";
+
 // Reusing the same animation variants from the About page for consistency
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -177,8 +179,17 @@ export default function Footer() {
           <p className="font-body text-xs text-brand-white/40">
             © {year} Mary Wambui Kamau. All rights reserved.
           </p>
-          <p className="font-body text-xs text-brand-white/30">
-            Designed with purpose.
+          <p className="mt-2 text-xs" style={{ color: "#F5F5DC" }}>
+            Designed and built with care in Kenya | Powered by{" "}
+            <a
+              href={portfolioUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors duration-200 underline"
+              style={{ color: "#DAA520" }}
+            >
+              K-Space
+            </a>
           </p>
         </div>
       </div>
